@@ -2,10 +2,6 @@
 
 # get_next_line — Reading a File Descriptor, One Line at a Time
 
-![C](https://img.shields.io/badge/language-C-blue.svg)
-![Norm](https://img.shields.io/badge/norminette-passing-brightgreen)
-![Score](https://img.shields.io/badge/score-125%2F100-success)
-
 ## Description
 
 **get_next_line** implements a function that reads and returns one line at a time from a file descriptor, handling successive calls correctly across any `BUFFER_SIZE`. It works on regular files, standard input, and — in the bonus — multiple file descriptors simultaneously.
